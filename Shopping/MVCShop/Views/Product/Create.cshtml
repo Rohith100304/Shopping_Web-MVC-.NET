@@ -1,0 +1,38 @@
+﻿@model MVCShop.Models.ProductMVC
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Add</h1>
+<hr />
+<div class="row" style="justify-content:center">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            @* <div class="form-group">
+                <label asp-for="Id" class="control-label"></label>
+                <input asp-for="Id" class="form-control" />
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div> *@
+            <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="floatingName" placeholder="Name" asp-for="Name" />
+                <label for="floatingName" asp-for="Name" class="control-label">Name</label>
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-floating mb-3">
+                <input type="number" class="form-control" id="floatingPrice" placeholder="Price" asp-for="Price" />
+                <label for="floatingPrice" asp-for="Price" class="control-label">Price</label>
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+                <a class="btn btn-outline-primary" asp-action="Index">Back to Menu</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

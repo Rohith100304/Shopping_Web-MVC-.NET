@@ -1,0 +1,447 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\$\\c#\\MVC\\Shopping\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\udetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\udetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\userindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\userindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\user\\userlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\user\\userlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\admin\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\models\\usermvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\models\\usermvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\models\\productmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\models\\productmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|d:\\$\\c#\\mvc\\shopping\\mvcshop\\models\\adminmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE325274-1253-4088-B0A4-BFD62040377A}|MVCShop\\MVCShop.csproj|solutionrelative:mvcshop\\models\\adminmvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\repositaries\\ishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\repositaries\\ishop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\repositaries\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\repositaries\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\repositaries\\shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\repositaries\\shopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\model\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\model\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|d:\\$\\c#\\mvc\\shopping\\shopping\\migrations\\20251025073659_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA3F5A5-2C6F-45A9-A9F0-C8D3BED4659E}|Shopping\\Shopping.csproj|solutionrelative:shopping\\migrations\\20251025073659_shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UDetails.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\UDetails.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\UDetails.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\UDetails.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\UDetails.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T08:18:00.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\Create.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T04:27:51.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T05:02:49.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T05:25:01.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserIndex.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\UserIndex.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\UserIndex.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\UserIndex.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\UserIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T08:11:04.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:47:26.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:19:36.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserLogin.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\User\\UserLogin.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\User\\UserLogin.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\User\\UserLogin.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\User\\UserLogin.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:39:52.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Product\\Details.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T05:31:26.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MVCShop\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:34:49.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Admin\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Admin\\Create.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Admin\\Create.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Admin\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T10:01:17.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCShop\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAwLYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T10:37:39.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T09:21:24.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCShop\\Views\\User\\Create.cshtml",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "MVCShop\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T07:50:07.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Program.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Program.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Program.cs",
+              "RelativeToolTip": "MVCShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:22:02.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserMVC.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\UserMVC.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Models\\UserMVC.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\UserMVC.cs",
+              "RelativeToolTip": "MVCShop\\Models\\UserMVC.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:18:02.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductMVC.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\ProductMVC.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Models\\ProductMVC.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\ProductMVC.cs",
+              "RelativeToolTip": "MVCShop\\Models\\ProductMVC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:18:36.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "MVCShop\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:15:09.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminMVC.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\AdminMVC.cs",
+              "RelativeDocumentMoniker": "MVCShop\\Models\\AdminMVC.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\MVCShop\\Models\\AdminMVC.cs",
+              "RelativeToolTip": "MVCShop\\Models\\AdminMVC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:16:10.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Shopping\\Model\\Product.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\Product.cs",
+              "RelativeToolTip": "Shopping\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:51:36.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShopContext.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\ShopContext.cs",
+              "RelativeDocumentMoniker": "Shopping\\Repositaries\\ShopContext.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\ShopContext.cs",
+              "RelativeToolTip": "Shopping\\Repositaries\\ShopContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:56:26.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\Shop.cs",
+              "RelativeDocumentMoniker": "Shopping\\Repositaries\\Shop.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\Shop.cs",
+              "RelativeToolTip": "Shopping\\Repositaries\\Shop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:56:11.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IShop.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\IShop.cs",
+              "RelativeDocumentMoniker": "Shopping\\Repositaries\\IShop.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Repositaries\\IShop.cs",
+              "RelativeToolTip": "Shopping\\Repositaries\\IShop.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA/wAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:55:55.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\Admin.cs",
+              "RelativeDocumentMoniker": "Shopping\\Model\\Admin.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\Admin.cs",
+              "RelativeToolTip": "Shopping\\Model\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:54:20.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\User.cs",
+              "RelativeDocumentMoniker": "Shopping\\Model\\User.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Model\\User.cs",
+              "RelativeToolTip": "Shopping\\Model\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T06:52:44.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251025073659_Shop.cs",
+              "DocumentMoniker": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Migrations\\20251025073659_Shop.cs",
+              "RelativeDocumentMoniker": "Shopping\\Migrations\\20251025073659_Shop.cs",
+              "ToolTip": "D:\\$\\c#\\MVC\\Shopping\\Shopping\\Migrations\\20251025073659_Shop.cs",
+              "RelativeToolTip": "Shopping\\Migrations\\20251025073659_Shop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:36:59.843Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

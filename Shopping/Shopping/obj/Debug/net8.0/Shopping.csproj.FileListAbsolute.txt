@@ -1,0 +1,14 @@
+D:\$\c#\MVC\Shopping\Shopping\bin\Debug\net8.0\Shopping.deps.json
+D:\$\c#\MVC\Shopping\Shopping\bin\Debug\net8.0\Shopping.runtimeconfig.json
+D:\$\c#\MVC\Shopping\Shopping\bin\Debug\net8.0\Shopping.dll
+D:\$\c#\MVC\Shopping\Shopping\bin\Debug\net8.0\Shopping.pdb
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.csproj.AssemblyReference.cache
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.GeneratedMSBuildEditorConfig.editorconfig
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.AssemblyInfoInputs.cache
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.AssemblyInfo.cs
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.csproj.CoreCompileInputs.cache
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.dll
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\refint\Shopping.dll
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.pdb
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\Shopping.genruntimeconfig.cache
+D:\$\c#\MVC\Shopping\Shopping\obj\Debug\net8.0\ref\Shopping.dll

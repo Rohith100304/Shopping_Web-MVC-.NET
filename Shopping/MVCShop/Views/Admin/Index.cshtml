@@ -1,0 +1,50 @@
+﻿@model MVCShop.Models.AdminMVC
+
+@{
+    ViewData["Title"] = "Admin Login";
+}
+
+<hr />
+<div class="row" style="justify-content:center">
+    <div class="col-md-4">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col">
+                    <input type="radio" class="btn-check" name="Login" id="option1" autocomplete="off" checked>
+                    <label class="btn" for="option1"><a class="btn btn-success" asp-action="Index" asp-controller="Admin">Admin Login</a></label>
+                </div>
+                <div class="col">
+                    <input type="radio" class="btn-check" name="Login" id="option2" autocomplete="off">
+                    <label class="btn" for="option2"><a class="btn btn-outline-success" asp-action="UserLogin" asp-controller="User">User Login</a></label>
+                </div>
+            </div>
+        </div>
+        <form asp-action="Index">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" asp-for="EmailId" class="form-control" />
+                <label for="floatingInput" asp-for="EmailId">Email address</label>
+                <span asp-validation-for="EmailId" class="text-danger"></span>
+            </div>
+            @* <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div> *@
+            <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="floatingpassword" placeholder="password" asp-for="Password" class="form-control" />
+                <label for="floatingpassword" asp-for="Password">Password</label>
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <p style="color:red">@ViewBag.er</p>
+            <div class="form-group">
+                <input type="submit" value="Login" class="btn btn-primary" />
+                <a class="btn btn-outline-primary" style="float:right" asp-action="Create">Create</a>
+            </div>
+
+        </form>
+    </div>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
